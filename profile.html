@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>StudyHub — Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+            <h2>My Profile</h2>
+            <div>
+                <button onclick="location.href='dashboard.html'">Back</button>
+                <button style="margin-left:8px;background:#f15b5b" onclick="logout()">Logout</button>
+            </div>
+        </div>
+
+        <label>Role</label>
+        <input id="p_role" disabled>
+
+        <label>Name</label>
+        <input id="p_name">
+
+        <label>Email (cannot change)</label>
+        <input id="p_email" disabled>
+
+        <label>Change Password (leave empty to keep)</label>
+        <input id="p_password" type="password">
+
+        <label>Department</label>
+        <select id="p_dept">
+            <option value="">--</option>
+            <option value="ads">AI & DS</option>
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="it">IT</option>
+            <option value="civil">Civil</option>
+            <option value="mech">Mechanical</option>
+        </select>
+
+        <label>Year</label>
+        <select id="p_year">
+            <option value="">--</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+        </select>
+
+        <label>Bio</label>
+        <textarea id="p_bio" rows="3" placeholder="Short bio"></textarea>
+
+        <button onclick="saveProfile()">Save Profile</button>
+    </div>
+
+    <script src="app.js"></script>
+    <script> initProfilePage(); </script>
+</body>
+
+</html>
+<form id="profileForm">
+    <label for="profilePic">Upload Profile Photo:</label>
+    <input type="file" id="profilePic" accept="image/*" />
+    <button type="submit">Upload</button>
+</form>
+<img id="preview" src="" alt="Profile Preview" style="max-width:150px; display:block; margin-top:10px;">

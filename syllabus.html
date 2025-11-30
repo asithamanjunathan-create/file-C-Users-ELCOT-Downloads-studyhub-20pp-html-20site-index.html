@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>StudyHub — Department</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+                <h2 id="dept_title">Department</h2>
+                <p style="margin:0;color:var(--muted)">Choose year to view items</p>
+            </div>
+            <div>
+                <button onclick="location.href='dashboard.html'">Back</button>
+                <button style="margin-left:8px" onclick="location.href='profile.html'">My Profile</button>
+            </div>
+        </div>
+
+        <div id="syllabus_area"></div>
+    </div>
+
+    <script src="app.js"></script>
+    <script> initSyllabusPage(); </script>
+</body>
+
+</html>

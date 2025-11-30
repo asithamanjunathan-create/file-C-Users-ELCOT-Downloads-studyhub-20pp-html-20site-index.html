@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>StudyHub — Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="center">
+        <h2>StudyHub</h2>
+        <p>Login with email and password</p>
+
+        <input id="l_email" placeholder="Email">
+        <input id="l_password" type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+
+        <p style="margin-top:12px">New here? <a class="link" href="register.html">Create an account</a></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
+<h2>All Profiles</h2>
+<div id="profileList" class="profile-list"></div><label for="department">Department:</label>
+<select id="department" required>
+    <option value="CSE">CSE</option>
+    <option value="ECE">ECE</option>
+    <option value="MECH">MECH</option>
+    <option value="CIVIL">CIVIL</option>
+</select>
+
+<!-- Filter dropdown -->
+<h3>Filter by Department:</h3>
+<select id="filterDepartment">
+    <option value="">All</option>
+    <option value="CSE">CSE</option>
+    <option value="ECE">ECE</option>
+    <option value="MECH">MECH</option>
+    <option value="CIVIL">CIVIL</option>
+</select>
+<div id="loginSection">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button id="loginBtn">Login</button>
+</div>
+
+<div id="appSection" style="display:none;">
+    <!-- Upload form and profile list as before -->
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>

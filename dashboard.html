@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>StudyHub — Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="topbar">
+            <div>
+                <h1>StudyHub</h1>
+                <p style="margin:0;color:var(--muted)">All departments • notes • syllabus • past papers</p>
+            </div>
+            <div id="dash_user"></div>
+        </div>
+
+        <h3>Departments</h3>
+        <div class="menu-box">
+            <div class="menu-item" onclick="openDeptShort('ads')">
+                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135693.png" alt="">
+                <div>AI & DS</div>
+            </div>
+
+            <div class="menu-item" onclick="openDeptShort('cse')">
+                <img src="https://cdn-icons-png.flaticon.com/512/906/906334.png" alt="">
+                <div>CSE</div>
+            </div>
+
+            <div class="menu-item" onclick="openDeptShort('ece')">
+                <img src="https://cdn-icons-png.flaticon.com/512/3063/3063822.png" alt="">
+                <div>ECE</div>
+            </div>
+
+            <div class="menu-item" onclick="openDeptShort('it')">
+                <img src="https://cdn-icons-png.flaticon.com/512/2721/2721291.png" alt="">
+                <div>IT</div>
+            </div>
+
+            <div class="menu-item" onclick="openDeptShort('civil')">
+                <img src="https://cdn-icons-png.flaticon.com/512/2303/2303987.png" alt="">
+                <div>Civil</div>
+            </div>
+
+            <div class="menu-item" onclick="openDeptShort('mech')">
+                <img src="https://cdn-icons-png.flaticon.com/512/497/497738.png" alt="">
+                <div>Mechanical</div>
+            </div>
+
+            <div class="menu-item" onclick="location.href='profile.html'">
+                <img src="https://cdn-icons-png.flaticon.com/512/1077/1077114.png" alt="">
+                <div>My Profile</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script> initDashboard(); </script>
+</body>
+
+</html>

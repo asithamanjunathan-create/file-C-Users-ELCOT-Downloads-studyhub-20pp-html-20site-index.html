@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>StudyHub — Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="center">
+        <h2>Create Account</h2>
+
+        <select id="r_role">
+            <option value="student">Student</option>
+            <option value="teacher">Teacher</option>
+        </select>
+
+        <input id="r_name" placeholder="Full name">
+        <input id="r_email" placeholder="Email (unique)">
+        <input id="r_password" type="password" placeholder="Password">
+
+        <label style="font-size:13px;color:var(--muted)">Department (optional)</label>
+        <select id="r_dept">
+            <option value="">-- Select Department --</option>
+            <option value="ads">AI & DS</option>
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="it">IT</option>
+            <option value="civil">Civil</option>
+            <option value="mech">Mechanical</option>
+        </select>
+
+        <label style="font-size:13px;color:var(--muted)">Year (optional)</label>
+        <select id="r_year">
+            <option value="">-- Year --</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+        </select>
+
+        <button onclick="register()">Register & Continue</button>
+
+        <p style="margin-top:12px">Already have account? <a class="link" href="index.html">Login</a></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

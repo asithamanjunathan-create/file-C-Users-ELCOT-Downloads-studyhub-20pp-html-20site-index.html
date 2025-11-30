@@ -1,0 +1,218 @@
+/* css/style.css - base styling for StudyHub */
+:root {
+    --primary: #2b4eff;
+    --bg: #eef2ff;
+    --card: #ffffff;
+    --muted: #6b6f76;
+    --accent: #ffd166;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: var(--bg);
+    color: #222;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 980px;
+    margin: 30px auto;
+    background: var(--card);
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(15, 25, 60, 0.06);
+}
+
+.center {
+    max-width: 420px;
+    margin: 40px auto;
+    background: var(--card);
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(15, 25, 60, 0.06);
+}
+
+h1,
+h2,
+h3 {
+    margin: 6px 0 16px;
+    color: var(--primary)
+}
+
+p {
+    color: var(--muted)
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px 12px;
+    margin: 8px 0 14px;
+    border-radius: 10px;
+    border: 1px solid #e6e9ff;
+    font-size: 14px;
+}
+
+button {
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.small-btn {
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.link {
+    color: var(--primary);
+    text-decoration: none
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.topbar .user {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e3eaff, #d6f0ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* Dashboard grid */
+.menu-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.menu-item {
+    background: linear-gradient(180deg, #fff, #fbfdff);
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(10, 20, 60, 0.04);
+    cursor: pointer;
+}
+
+.menu-item img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px
+}
+
+/* Lists */
+.card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.card {
+    background: #fff;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #f0f3ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Responsive small screen */
+@media (max-width:600px) {
+    .center {
+        margin: 18px 16px;
+        padding: 18px
+    }
+
+    .container {
+        margin: 16px;
+        padding: 18px
+    }
+}
+
+#timetable {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f2f7ff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+#timetable h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #003366;
+}
+
+#timeTableTable {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#timeTableTable th,
+#timeTableTable td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+#timeTableTable th {
+    background: #003366;
+    color: white;
+}
+
+.profile-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.profile-card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    width: 120px;
+    text-align: center;
+    background-color: #fafafa;
+}
+
+.profile-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 5px;
+}
